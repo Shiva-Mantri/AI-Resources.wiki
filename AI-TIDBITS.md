@@ -1,3 +1,3 @@
-* **Data augmentation** is a technique used to artificially increase the diversity of your dataset in order to increase your dataset size. 
-  * This strategy is especially helpful when data is scarce or if your model is overfitting. 
-  * Source - https://www.comet.ml/site/customer-case-study-building-an-end-to-end-speech-recognition-model-in-pytorch-with-assemblyai
+* Data augmentation is a technique used to artificially increase the diversity of your dataset in order to increase your dataset size. This strategy is especially helpful when data is scarce or if your model is overfitting. [source](https://www.comet.ml/site/customer-case-study-building-an-end-to-end-speech-recognition-model-in-pytorch-with-assemblyai)
+
+* Columns that have few unique values are probably not contributing anything useful to predicting the target value. This is not absolutely true, but it is true enough that you should test the performance of your model fit on a dataset with columns of this type removed. [source](https://machinelearningmastery.com/create-custom-data-transforms-for-scikit-learn/)

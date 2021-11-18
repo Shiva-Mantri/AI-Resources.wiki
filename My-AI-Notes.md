@@ -1,9 +1,15 @@
-### Model Creation
+## Basic Model Set up and Training
+### Set Up Data
 * Load Data ` data = pd.read_csv(file_location)`
 * Inspect Columns, identify relevant features (X), and target (y) `data.columns, data.head(), data.describe()`
 * Clean Data, e.g. remove nulls, etc  `data.dropna(axis=0)`
-* features = ['col1', 'col2']
-* X = DF[features]
+* Identify features `features = ['col1', 'col2']`
+* Get data for relevant features `X = data[features]`
+* Get data for target `y = data.targetColumn`
+
+### Model Train/Fit
+* Pick a relevant model e.g. `sklearn.tree import DecisionTreeRegressor`
+* 
 
 ### Model Validation
 * Prediction Accuracy - It is the measure of Model Quality and represents how close predictions are to actual values.

@@ -6,12 +6,12 @@
 * Identify features `features = ['col1', 'col2']`
 * Get data for relevant features `X = data[features]`
 * Get data for target `y = data.targetColumn`
+* TODO split details
 
 ### Model Train/Fit
-* Pick a relevant model e.g. `sklearn.tree import DecisionTreeRegressor`
-* 
+* Pick a relevant model e.g. `model = sklearn.tree.DecisionTreeRegressor(someParams)`
+* Fit with X (training data) and y (target) `model.fit(X, y)`
 
-### Model Validation
-* Prediction Accuracy - It is the measure of Model Quality and represents how close predictions are to actual values.
-* Instead of measuring/comparing each and every predicted value, model quality is summarized into a single metric - One such metric is MAE - Mean Absolute Error
-* MAE = average(|error - prediction|)
+### Predict and validate
+* Predict with Test Data `prediction = model.predict(testData)`
+* Validate with a model quality metric, e.g. Mean Absolute Error `sklearn.metrics.mean_absolute_error(y, prediction)`
